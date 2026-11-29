@@ -1,7 +1,7 @@
 {
- "key": "b9d90550",
+ "key": "143970a7",
  "stars": 1,
- "contributions": 461,
+ "contributions": 481,
  "repos": 12,
  "followers": 1,
  "languages": [
@@ -10,16 +10,20 @@
    75491
   ],
   [
+   "HTML",
+   24899
+  ],
+  [
+   "CSS",
+   22339
+  ],
+  [
    "C++",
    9493
   ],
   [
    "JavaScript",
-   6183
-  ],
-  [
-   "HTML",
-   5868
+   8870
   ],
   [
    "Java",
@@ -103,7 +107,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 20,
     "day": 29,
     "today": true
    },
@@ -116,7 +120,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 11
  },
  "pins": [
@@ -226,12 +230,12 @@
    "topics": []
   },
   {
-   "name": "LoboThExile.github.io",
-   "url": "https://github.com/LoboThExile/LoboThExile.github.io",
+   "name": "whoami",
+   "url": "https://github.com/LoboThExile/whoami",
    "text": "",
    "fork": false,
    "stars": 0,
-   "language": null,
+   "language": "CSS",
    "topics": []
   },
   {
