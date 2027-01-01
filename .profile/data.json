@@ -1,5 +1,5 @@
 {
- "key": "b9b0133d",
+ "key": "fda2d236",
  "stars": 1,
  "contributions": 543,
  "repos": 12,
@@ -129,14 +129,18 @@
    {
     "c": 0,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 0,
   "longest": 11
  },
  "pins": [
